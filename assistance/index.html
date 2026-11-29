@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Assistance — Prométhée</title>
+<meta name="description" content="Aide et contact pour l'application Prométhée.">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg:#23262A; --card:#2A2E35; --border:#3E434B;
+    --ink:#CDD1D5; --dim:#9AA0A7; --faint:#767C84; --flame:#E4714D;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:0 1.25rem;padding-top:calc(3rem + env(safe-area-inset-top,0px));
+    padding-bottom:calc(4rem + env(safe-area-inset-bottom,0px));
+    background:var(--bg);color:var(--ink);
+    font:400 17px/1.65 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif}
+  main{max-width:44rem;margin:0 auto}
+  .kicker{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);margin:0 0 .75rem}
+  h1{font-size:clamp(1.9rem,6vw,2.6rem);line-height:1.15;letter-spacing:-.02em;font-weight:600;margin:0 0 1.5rem}
+  h2{font-size:1.2rem;font-weight:600;margin:2.5rem 0 .75rem;padding-top:1.5rem;border-top:1px solid var(--border)}
+  h2:first-of-type{border-top:0;padding-top:0}
+  p,li{color:var(--dim)}
+  p{margin:0 0 1rem}
+  strong{color:var(--ink);font-weight:600}
+  ul{padding-left:1.2rem;margin:0 0 1rem}
+  li{margin-bottom:.5rem}
+  a{color:var(--flame);text-underline-offset:2px}
+  .encadre{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.35rem}
+  .encadre p{margin:0;color:var(--ink)}
+  footer{margin-top:3.5rem;padding-top:1.5rem;border-top:1px solid var(--border);color:var(--faint);font-size:.85rem}
+  @media (prefers-color-scheme:light){
+    :root{--bg:#F4F4F3;--card:#FFF;--border:#DCDCDA;--ink:#141517;--dim:#4A4F55;--faint:#83888F;--flame:#B3350F}
+  }
+</style>
+</head>
+<body>
+<main>
+  <p class="kicker">Prométhée</p>
+  <h1>Assistance</h1>
+
+  <div class="encadre">
+    <p>Une question, un bug, une valeur nutritionnelle qui semble fausse ?
+    Écris à <a href="mailto:hugo.cotty1@gmail.com">hugo.cotty1@gmail.com</a>.
+    Les messages reçoivent une réponse sous 72 heures.</p>
+  </div>
+
+  <h2>Questions fréquentes</h2>
+
+  <p><strong>L'application fonctionne-t-elle sans réseau ?</strong><br>
+  En partie. Les 3 341 aliments de la table CIQUAL 2025 de l'ANSES sont embarqués
+  dans l'application : la recherche et le journal fonctionnent sans connexion.
+  Le conseiller, sa voix, la reconnaissance d'une assiette en photo et le scan
+  d'un code-barres (OpenFoodFacts) demandent une connexion.</p>
+
+  <p><strong>Où sont stockées mes données ?</strong><br>
+  Dans le stockage privé de l'application, sur ton téléphone. Il n'y a aucun
+  compte. Quand tu parles au conseiller ou montres une assiette, ce qui est
+  nécessaire pour te répondre passe par un relais vers l'IA de Google, avec ton
+  accord et sans rien y conserver (voir la page de confidentialité). Pour ne rien
+  perdre en cas de changement d'appareil, active la sauvegarde iCloud dans
+  Réglages &rsaquo; ton nom &rsaquo; iCloud.</p>
+
+  <p><strong>Comment exporter ou supprimer mes données ?</strong><br>
+  Depuis l'écran <strong>Profil &rsaquo; Données &amp; Confidentialité</strong> :
+  export en CSV ou JSON, et suppression complète en une action. Ces deux
+  fonctions restent accessibles même sans abonnement.</p>
+
+  <p><strong>Une valeur nutritionnelle me paraît fausse.</strong><br>
+  Les valeurs des aliments viennent de la table CIQUAL de l'ANSES et ne sont ni
+  modifiées ni arrondies. Celles des produits scannés viennent d'OpenFoodFacts,
+  une base collaborative où chacun peut corriger une fiche. Écris-moi si un écart
+  te semble anormal.</p>
+
+  <h2>Abonnement</h2>
+
+  <p>Prométhée s'utilise avec l'abonnement Prométhée+, mensuel ou annuel. Selon
+  ton pays, il commence par 7 jours d'essai gratuit : rien n'est débité si tu
+  résilies avant la fin de l'essai.</p>
+
+  <p>L'abonnement se gère entièrement depuis ton compte Apple :
+  <strong>Réglages &rsaquo; ton nom &rsaquo; Abonnements</strong>. C'est aussi
+  là qu'on le résilie. L'application n'a aucun moyen de le faire à ta place, et
+  n'a accès à aucune information de paiement.</p>
+
+  <p>Si un abonnement payé n'apparaît pas, utilise
+  <strong>Restaurer mes achats</strong> sur l'écran d'abonnement.</p>
+
+  <h2>Confidentialité</h2>
+  <p>La politique complète est consultable sur
+  <a href="../">la page de confidentialité</a>.</p>
+
+  <footer>Prométhée — coach nutrition, fondé sur la table CIQUAL 2025 de l'ANSES.</footer>
+</main>
+</body>
+</html>

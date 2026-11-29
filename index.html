@@ -1,215 +1,249 @@
 <!doctype html>
+<!--
+NE PAS PUBLIER avant que ces deux points soient vrais :
+1. la facturation Gemini est activée (phrase sur Google, « Prestataires ») ;
+2. la version de l'app avec l'écran d'accord est celle qui est distribuée (« Bases légales »).
+Retirer ce commentaire à la publication.
+-->
 <html lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Politique de confidentialité — Prométhée</title>
-<meta name="description" content="Prométhée ne collecte aucune donnée personnelle. Tout reste sur votre téléphone.">
+<meta name="description" content="Ce que Prométhée garde sur votre téléphone, ce qui en sort quand vous parlez au conseiller, et vos droits.">
 <style>
   :root {
-    color-scheme: light dark;
-    --bg:      #23262A;
-    --card:    #2A2E35;
-    --border:  #3E434B;
-    --ink:     #CDD1D5;
-    --dim:     #9AA0A7;
-    --faint:   #767C84;
-    --flame:   #E4714D;
-    --maxw:    44rem;
+    color-scheme: light;
+    --bg: #F6F3F0; --card: #FFFFFF; --border: #E6DED5;
+    --ink: #3B3633; --dim: #5F5750; --faint: #6B625C;
+    --maxw: 44rem;
   }
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; }
   body {
     margin: 0;
-    padding: 0 1.25rem;
-    padding-top: calc(3rem + env(safe-area-inset-top, 0px));
-    padding-bottom: calc(4rem + env(safe-area-inset-bottom, 0px));
-    background: var(--bg);
-    color: var(--ink);
-    font: 400 17px/1.65 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    padding: calc(3rem + env(safe-area-inset-top, 0px)) 1rem calc(4rem + env(safe-area-inset-bottom, 0px));
+    background: var(--bg); color: var(--ink);
+    font: 400 17px/1.65 "Helvetica Neue", Helvetica, Arial, sans-serif;
   }
   main { max-width: var(--maxw); margin: 0 auto; }
-
-  .kicker {
-    font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase;
-    color: var(--faint); margin: 0 0 0.75rem;
-  }
-  h1 {
-    font-size: clamp(1.9rem, 6vw, 2.6rem); line-height: 1.15;
-    letter-spacing: -0.02em; font-weight: 600; margin: 0 0 0.5rem;
-  }
+  .kicker { font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--faint); margin: 0 0 0.75rem; }
+  h1 { font-size: clamp(1.9rem, 6vw, 2.6rem); line-height: 1.15; letter-spacing: -0.02em; font-weight: 300; margin: 0 0 0.5rem; }
   .maj { color: var(--dim); font-size: 0.9rem; margin: 0 0 2.5rem; }
-
-  h2 {
-    font-size: 1.2rem; font-weight: 600; letter-spacing: -0.01em;
-    margin: 2.75rem 0 0.75rem; padding-top: 1.75rem;
-    border-top: 1px solid var(--border);
-  }
+  h2 { font-size: 1.2rem; font-weight: 500; margin: 2.75rem 0 0.75rem; padding-top: 1.75rem; border-top: 1px solid var(--border); }
   h2:first-of-type { border-top: 0; padding-top: 0; }
-
+  h3 { font-size: 1rem; font-weight: 500; margin: 1.75rem 0 0.5rem; }
   p, li { color: var(--dim); }
   p { margin: 0 0 1rem; }
-  strong { color: var(--ink); font-weight: 600; }
+  strong { color: var(--ink); font-weight: 500; }
   ul { padding-left: 1.2rem; margin: 0 0 1rem; }
   li { margin-bottom: 0.5rem; }
-
-  code {
-    font: 500 0.88em/1 ui-monospace, SFMono-Regular, Menlo, monospace;
-    background: var(--card); border: 1px solid var(--border);
-    border-radius: 4px; padding: 0.15em 0.4em; color: var(--ink);
-  }
-
-  .resume {
-    background: var(--card); border: 1px solid var(--border);
-    border-radius: 14px; padding: 1.25rem 1.35rem; margin-bottom: 0.5rem;
-  }
-  .resume p { margin: 0; color: var(--ink); }
-
-  .table-wrap { overflow-x: auto; margin: 0 0 1.25rem; }
-  table { border-collapse: collapse; width: 100%; min-width: 30rem; font-size: 0.94rem; }
-  th, td { text-align: left; padding: 0.6rem 0.9rem 0.6rem 0; border-bottom: 1px solid var(--border); }
-  th { color: var(--ink); font-weight: 600; white-space: nowrap; }
+  a { color: var(--ink); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  .resume { background: var(--card); border-radius: 20px; padding: 1.25rem 1.35rem; }
+  .resume p, .resume li { color: var(--ink); }
+  .resume > :last-child { margin-bottom: 0; }
+  .table-wrap { margin: 0 0 1.25rem; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.94rem; }
+  th, td { text-align: left; vertical-align: top; padding: 0.6rem 0.9rem 0.6rem 0; border-bottom: 1px solid var(--border); }
+  th { color: var(--ink); font-weight: 500; }
   td { color: var(--dim); }
-
-  a { color: var(--flame); text-decoration-thickness: 1px; text-underline-offset: 2px; }
-
-  footer {
-    margin-top: 3.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border);
-    color: var(--faint); font-size: 0.85rem;
-  }
-
   @media (max-width: 640px) {
-    table { min-width: 0; }
     thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
-    tr {
-      display: block; border: 1px solid var(--border); border-radius: 10px;
-      padding: 0.5rem 0.9rem; margin-bottom: 0.6rem; background: var(--card);
-    }
+    tr { display: block; border-radius: 14px; padding: 0.5rem 0.9rem; margin-bottom: 0.6rem; background: var(--card); }
     td { display: flex; gap: 0.75rem; padding: 0.3rem 0; border: 0; }
-    td::before {
-      content: attr(data-l); color: var(--faint); flex: 0 0 5.5rem;
-      font-size: 0.82rem; line-height: 1.5;
-    }
-    tr td:first-child { color: var(--ink); font-weight: 600; }
-  }
-
-  @media (prefers-color-scheme: light) {
-    :root {
-      --bg: #F4F4F3; --card: #FFFFFF; --border: #DCDCDA;
-      --ink: #141517; --dim: #4A4F55; --faint: #83888F; --flame: #B3350F;
-    }
+    td::before { content: attr(data-l); color: var(--faint); flex: 0 0 5.5rem; font-size: 0.82rem; line-height: 1.5; }
+    tr td:first-child { color: var(--ink); font-weight: 500; }
   }
 </style>
 </head>
 <body>
 <main>
 
-  <p class="kicker">Prométhée</p>
-  <h1>Politique de confidentialité</h1>
-  <p class="maj">Dernière mise à jour : 2 octobre 2026</p>
+<p class="kicker">Prométhée</p>
+<h1>Politique de confidentialité</h1>
 
-  <h2>En résumé</h2>
-  <div class="resume">
-    <p>Prométhée ne collecte aucune donnée personnelle. Tout ce que vous enregistrez —
-    journal alimentaire, objectifs, poids, recettes, photo de profil — reste sur votre
-    téléphone. Il n'existe aucun compte, aucun serveur et aucun outil de mesure d'audience.</p>
-  </div>
+<p class="maj">Dernière mise à jour : 29 novembre 2026</p>
 
-  <h2>Responsable du traitement</h2>
-  <p>Cette application est éditée par un particulier. Pour toute question relative à vos
-  données : <a href="mailto:hugo.cotty1@gmail.com">hugo.cotty1@gmail.com</a>.</p>
+<h2>En résumé</h2>
 
-  <h2>Données traitées et lieu de stockage</h2>
-  <p>Les informations suivantes sont enregistrées <strong>localement</strong>, dans le
-  stockage privé de l'application, et ne sont transmises à personne :</p>
+<div class="resume">
+<p>Prométhée n'a pas de compte et l'éditeur ne détient aucune base de données sur ses utilisateurs. Votre journal, votre poids et vos objectifs sont enregistrés sur votre téléphone.</p>
 
-  <div class="table-wrap">
-    <table>
-      <thead>
-        <tr><th>Donnée</th><th>Origine</th><th>Finalité</th></tr>
-      </thead>
-      <tbody>
-        <tr><td data-l="Donnée">Prénom</td><td data-l="Origine">Vous</td><td data-l="Finalité">Personnaliser l'affichage</td></tr>
-        <tr><td data-l="Donnée">Journal alimentaire</td><td data-l="Origine">Vous</td><td data-l="Finalité">Calculer vos apports</td></tr>
-        <tr><td data-l="Donnée">Objectifs nutritionnels</td><td data-l="Origine">Vous ou le calculateur</td><td data-l="Finalité">Situer vos apports</td></tr>
-        <tr><td data-l="Donnée">Journal de poids</td><td data-l="Origine">Vous</td><td data-l="Finalité">Suivre une tendance</td></tr>
-        <tr><td data-l="Donnée">Recettes et plats enregistrés</td><td data-l="Origine">Vous</td><td data-l="Finalité">Rejouer vos habitudes</td></tr>
-        <tr><td data-l="Donnée">Photo de profil</td><td data-l="Origine">Votre photothèque</td><td data-l="Finalité">Affichage dans l'app uniquement</td></tr>
-        <tr><td data-l="Donnée">Préférences de rappel</td><td data-l="Origine">Vous</td><td data-l="Finalité">Programmer des notifications locales</td></tr>
-        <tr><td data-l="Donnée">Produits scannés (cache)</td><td data-l="Origine">OpenFoodFacts</td><td data-l="Finalité">Permettre le scan hors ligne</td></tr>
-      </tbody>
-    </table>
-  </div>
+<p>Certaines fonctions ont toutefois besoin d'Internet :</p>
 
-  <p>Aucune de ces données n'est envoyée vers un serveur de l'éditeur, pour la raison
-  simple qu'il n'en existe pas.</p>
+<ul>
+<li><strong>quand vous parlez au conseiller ou lui montrez une assiette</strong>, et seulement si vous avez donné votre accord, votre message ou votre photo et un résumé de votre journée partent vers l'IA de Google, par un relais, sans votre prénom ni identifiant ;</li>
+<li><strong>quand vous scannez ou cherchez un produit</strong>, la requête interroge une base alimentaire publique.</li>
+</ul>
 
-  <h2>Connexions réseau</h2>
-  <p>L'application fonctionne hors ligne. Une seule connexion sortante existe :</p>
-  <ul>
-    <li><strong>OpenFoodFacts</strong> (<code>world.openfoodfacts.org</code>), interrogé
-    <strong>uniquement</strong> lorsque vous scannez un code-barres. Seul le code-barres
-    est transmis. Aucun identifiant, aucune donnée de votre journal n'accompagne la
-    requête. OpenFoodFacts est une base collaborative ouverte ; sa propre politique est
-    consultable sur son site.</li>
-  </ul>
-  <p>La table CIQUAL 2025 de l'ANSES, qui fournit les valeurs nutritionnelles, est
-  <strong>embarquée dans l'application</strong> : sa consultation ne génère aucune requête.</p>
+<p>Aucune publicité, aucune mesure d'audience, aucune revente de données.</p>
+</div>
 
-  <h2>Autorisations demandées</h2>
-  <ul>
-    <li><strong>Appareil photo</strong> — lecture des codes-barres. Aucune image n'est
-    enregistrée ni transmise.</li>
-    <li><strong>Photothèque</strong> — choix d'une photo de profil, copiée dans le
-    stockage privé de l'application.</li>
-    <li><strong>Notifications</strong> — rappels de repas et bilan hebdomadaire,
-    programmés localement. Aucun jeton de notification n'est créé ni enregistré.</li>
-  </ul>
-  <p>Ces trois autorisations sont facultatives. L'application reste pleinement utilisable
-  si vous les refusez, à l'exception des fonctions concernées.</p>
+<h2>Responsable du traitement</h2>
 
-  <h2>Abonnement Prométhée+</h2>
-  <p>L'abonnement facultatif Prométhée+ est vendu <strong>par Apple</strong>, via les
-  achats intégrés de l'App Store. L'éditeur ne voit à aucun moment vos coordonnées
-  bancaires : elles sont traitées par Apple seul, selon sa propre politique de
-  confidentialité, et ne transitent jamais par l'application.</p>
-  <p>L'application interroge l'App Store pour savoir si un abonnement est actif sur votre
-  identifiant Apple. Cette réponse — active ou non, et sa date d'échéance — reste sur
-  l'appareil. Elle n'est associée à aucun compte chez l'éditeur, qui n'en tient aucun
-  registre et ne dispose d'aucun moyen de vous identifier.</p>
-  <p>Les codes d'offre éventuels sont validés par l'App Store, jamais par l'application.</p>
+<p>Hugo Cotty, éditeur de l'application à titre individuel. Contact : <a href="mailto:hugo.cotty1@gmail.com">hugo.cotty1@gmail.com</a>.</p>
 
-  <h2>Suivi publicitaire</h2>
-  <p>Aucun. Pas de régie, pas de traceur, pas d'identifiant publicitaire, pas d'outil de
-  mesure d'audience, pas de service tiers d'analyse.</p>
+<h2>Ce qui reste sur votre téléphone</h2>
 
-  <h2>Vos droits (RGPD)</h2>
-  <p>Puisque vos données ne quittent jamais votre appareil, vous en gardez le contrôle
-  direct depuis l'écran <strong>Profil › Données &amp; Confidentialité</strong> :</p>
-  <ul>
-    <li><strong>Accès et portabilité (art. 15 et 20)</strong> — export au format CSV ou JSON.</li>
-    <li><strong>Effacement (art. 17)</strong> — suppression de la totalité des données en
-    une action, y compris les recettes, favoris, cache produits et rappels programmés.</li>
-  </ul>
-  <p>Désinstaller l'application supprime également l'intégralité des données.</p>
+<p>Les données suivantes sont enregistrées dans le stockage privé de l'application. L'éditeur n'y a pas accès.</p>
 
-  <h2>Enfants</h2>
-  <p>L'application n'est pas destinée aux enfants de moins de 13 ans et ne collecte
-  sciemment aucune donnée les concernant.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Donnée</th><th>Origine</th><th>Finalité</th></tr></thead>
+<tbody>
+<tr><td data-l="Donnée">Prénom</td><td data-l="Origine">Vous</td><td data-l="Finalité">Personnaliser l'affichage</td></tr>
+<tr><td data-l="Donnée">Journal alimentaire, eau, repas sautés</td><td data-l="Origine">Vous ou le conseiller</td><td data-l="Finalité">Calculer vos apports</td></tr>
+<tr><td data-l="Donnée">Objectifs nutritionnels</td><td data-l="Origine">Vous ou le calculateur</td><td data-l="Finalité">Situer vos apports</td></tr>
+<tr><td data-l="Donnée">Poids et poids visé</td><td data-l="Origine">Vous ou l'app Santé</td><td data-l="Finalité">Suivre une tendance</td></tr>
+<tr><td data-l="Donnée">Taille, âge, sexe, niveau d'activité</td><td data-l="Origine">Vous</td><td data-l="Finalité">Estimer votre dépense</td></tr>
+<tr><td data-l="Donnée">Séances de sport</td><td data-l="Origine">Vous ou l'app Santé</td><td data-l="Finalité">Compléter votre dépense quotidienne</td></tr>
+<tr><td data-l="Donnée">Recettes, plats, aliments personnels, portions, planning, liste de courses</td><td data-l="Origine">Vous</td><td data-l="Finalité">Retrouver vos habitudes</td></tr>
+<tr><td data-l="Donnée">Réponses du premier lancement (objectif, repas par jour, freins passés…)</td><td data-l="Origine">Vous</td><td data-l="Finalité">Adapter l'application et le conseiller</td></tr>
+<tr><td data-l="Donnée">Conversation avec Prométhée</td><td data-l="Origine">Vous et le conseiller</td><td data-l="Finalité">Reprendre l'échange</td></tr>
+<tr><td data-l="Donnée">Photo de profil</td><td data-l="Origine">Votre photothèque</td><td data-l="Finalité">Affichage dans l'application</td></tr>
+<tr><td data-l="Donnée">Photos de repas gardées dans le journal</td><td data-l="Origine">Votre appareil photo ou photothèque</td><td data-l="Finalité">Affichage dans le journal</td></tr>
+<tr><td data-l="Donnée">Préférences (rappels, voix, mémoire)</td><td data-l="Origine">Vous</td><td data-l="Finalité">Régler l'application</td></tr>
+<tr><td data-l="Donnée">Produits consultés (cache)</td><td data-l="Origine">Open Food Facts</td><td data-l="Finalité">Permettre le scan hors ligne</td></tr>
+</tbody>
+</table></div>
 
-  <h2>Avertissement médical</h2>
-  <p>Prométhée est un outil de suivi personnel à visée informative. Les repères affichés
-  proviennent de sources publiques (ANSES, PNNS, règlement UE 1169/2011, OMS) et
-  correspondent à des populations adultes générales. Ils ne constituent pas un avis
-  médical et ne remplacent pas la consultation d'un professionnel de santé, en
-  particulier en cas de grossesse, de pathologie, de traitement en cours ou de trouble du
-  comportement alimentaire.</p>
+<p>La table CIQUAL 2025 de l'ANSES est embarquée dans l'application : la consulter ne génère aucune requête.</p>
 
-  <h2>Modifications</h2>
-  <p>Toute évolution de cette politique sera publiée à cette adresse, avec mise à jour de
-  la date en tête de document.</p>
+<p>Si la sauvegarde iCloud de votre appareil est activée, ces données peuvent y figurer, sur votre compte Apple. Ce réglage relève d'Apple et de vous.</p>
 
-  <footer>Prométhée — suivi nutritionnel hors ligne, fondé sur la table CIQUAL 2025 de l'ANSES.</footer>
+<h2>Ce qui quitte votre téléphone</h2>
+
+<h3>Quand vous parlez au conseiller</h3>
+
+<p>À chaque message, l'application envoie :</p>
+
+<ul>
+<li>votre message et les échanges récents de la conversation (20 messages au plus) ;</li>
+<li>la date et l'heure ;</li>
+<li>votre objectif et vos cibles du jour ;</li>
+<li>tout ce qui est noté aujourd'hui, de quelque façon que ce soit, repas par repas, avec les quantités et les calories, ainsi que les repas sautés, le total, ce qu'il vous reste, vos fibres, sucres, graisses saturées et sel, et l'eau notée ;</li>
+<li>les calories de vos séances du jour et votre moyenne des 7 derniers jours ;</li>
+<li>votre dernier poids, celui d'il y a environ un mois et votre poids visé ;</li>
+<li>si vous la laissez activée, la <strong>mémoire de vos habitudes</strong> : le détail de vos 7 derniers jours (aliments par repas, repas sautés, calories, macronutriments et fibres), régularité et série en cours, aliments fréquents, repas rarement notés, nombre de repas par jour, freins indiqués au premier lancement, repas prévus, noms de vos plats, de vos recettes et de vos aliments personnels.</li>
+</ul>
+
+<p>Ne sont pas envoyés : votre prénom, votre taille, votre âge, votre sexe, votre photo de profil ou tout identifiant de compte ou d'appareil. Ce que vous écrivez part en revanche tel quel : évitez d'y mettre votre nom ou des informations que vous ne souhaitez pas transmettre.</p>
+
+<p>Ce que vous dites à voix haute est transcrit sur votre téléphone. Seul le texte est envoyé. L'audio n'est ni enregistré ni transmis.</p>
+
+<p>Dans la conversation à voix haute, la réponse du conseiller (un texte déjà produit par l'IA de Google) lui est renvoyée pour être lue par une voix de synthèse de Google, féminine ou masculine selon votre choix (ce choix est envoyé avec elle). Le relais ne la conserve pas. Si cette voix n'est pas disponible, la réponse est lue par la voix de votre téléphone.</p>
+
+<h3>Quand vous montrez une assiette</h3>
+
+<p>La photo est envoyée pour reconnaître les aliments et estimer leurs quantités. Le relais retire ses métadonnées (position, date, modèle d'appareil) avant de la transmettre à Google, et ne la conserve pas. Les calories sont ensuite calculées par l'application à partir des bases alimentaires, et non par l'IA.</p>
+
+<p>Une photo simplement ajoutée au journal, un code-barres ou une étiquette lus par la caméra restent sur votre téléphone. Seul le code-barres est ensuite transmis, comme expliqué ci-dessous.</p>
+
+<h3>Quand vous cherchez un produit ou un aliment</h3>
+
+<ul>
+<li><strong>Open Food Facts</strong> reçoit directement le code-barres scanné ou le texte recherché. Comme pour toute requête Internet, ce service voit votre adresse IP.</li>
+<li><strong>La base FoodData Central (USDA)</strong> reçoit, par le relais, le nom d'un aliment absent de la table CIQUAL. Elle ne reçoit rien d'autre et ne voit pas votre adresse IP.</li>
+</ul>
+
+<h2>Prestataires</h2>
+
+<div class="table-wrap"><table>
+<thead><tr><th>Prestataire</th><th>Rôle</th><th>Données</th><th>Conservation</th></tr></thead>
+<tbody>
+<tr><td data-l="Prestataire">Cloudflare</td><td data-l="Rôle">Héberge le relais</td><td data-l="Données">Messages, résumé et photos en transit ; adresse IP, pour acheminer la requête et limiter les abus</td><td data-l="Conservation">Le relais n'écrit ni message ni photo. Journaux techniques éventuels selon les conditions de Cloudflare</td></tr>
+<tr><td data-l="Prestataire">Google (API Gemini, offre payante)</td><td data-l="Rôle">Produit les réponses et analyse les photos</td><td data-l="Données">Message, résumé et photo, sans votre adresse IP</td><td data-l="Conservation">Selon ses conditions, Google ne s'en sert pas pour améliorer ses produits et les conserve une durée limitée pour détecter les abus et répondre à ses obligations légales</td></tr>
+<tr><td data-l="Prestataire">Open Food Facts</td><td data-l="Rôle">Base de produits</td><td data-l="Données">Code-barres ou recherche, adresse IP</td><td data-l="Conservation">Selon sa propre politique</td></tr>
+<tr><td data-l="Prestataire">USDA FoodData Central</td><td data-l="Rôle">Base d'aliments</td><td data-l="Données">Nom d'un aliment</td><td data-l="Conservation">Selon sa propre politique</td></tr>
+<tr><td data-l="Prestataire">Apple</td><td data-l="Rôle">Achats intégrés, app Santé, notifications et sauvegardes de l'appareil</td><td data-l="Données">Selon vos réglages Apple</td><td data-l="Conservation">Selon sa propre politique</td></tr>
+</tbody>
+</table></div>
+
+<p>Ces données peuvent être traitées hors de l'Union européenne, notamment aux États-Unis. Cloudflare et Google encadrent ces transferts par des garanties prévues par le RGPD : clauses contractuelles types de la Commission européenne ou Data Privacy Framework.</p>
+
+<p>Aucune de ces données n'est vendue ni utilisée à des fins publicitaires.</p>
+
+<h2>Bases légales</h2>
+
+<ul>
+<li><strong>Fonctionnement de l'application sur votre téléphone</strong> : la fourniture du service que vous avez demandé.</li>
+<li><strong>Conseiller et analyse des photos</strong> : votre consentement explicite, demandé sur un écran dédié avant le premier envoi. Sans lui, rien n'est transmis à l'IA. Vos habitudes alimentaires et votre poids pouvant relever des données de santé, ce consentement porte aussi sur elles (RGPD, art. 6.1.a et 9.2.a).</li>
+<li><strong>Limitation des abus sur le relais</strong> : l'intérêt légitime de protéger le service.</li>
+</ul>
+
+<p>Le conseiller ne prend aucune décision produisant des effets juridiques à votre égard. Ses réponses et ses estimations peuvent être inexactes : vous pouvez les corriger ou les retirer de votre journal.</p>
+
+<h2>Vos choix</h2>
+
+<ul>
+<li><strong>Retirer votre accord</strong> : Profil › Prométhée › Envoyer à l'IA de Google. Plus rien ne part vers l'IA : le conseiller ne répond plus, et vos assiettes sont reconnues par le téléphone, moins précisément. Le reste de l'application continue de fonctionner, et ce retrait vaut pour l'avenir.</li>
+<li><strong>Couper la mémoire</strong> : Profil › Prométhée › Ma mémoire de tes habitudes.</li>
+<li><strong>Effacer la conversation</strong> : icône corbeille de l'onglet Conseiller. Ce qui a été noté dans votre journal y reste.</li>
+<li><strong>Tout effacer</strong> : Profil › Données &amp; Confidentialité.</li>
+</ul>
+
+<h2>Autorisations demandées</h2>
+
+<ul>
+<li><strong>Appareil photo</strong> : code-barres, étiquettes et photos de repas. Les images de scan ne sont pas enregistrées. Seule une photo d'assiette soumise à la reconnaissance est transmise.</li>
+<li><strong>Photothèque</strong> : choisir une photo de profil ou de repas, lire une étiquette ou faire reconnaître une assiette déjà photographiée, auquel cas cette photo est transmise.</li>
+<li><strong>Micro et reconnaissance vocale</strong> : parler au conseiller et dicter un repas. La transcription se fait sur le téléphone. Les réponses lues à voix haute sont produites par une voix de Google (voir plus haut), ou par le téléphone si elle n'est pas disponible.</li>
+<li><strong>Notifications</strong> : rappels, bilan du soir et lettre de la semaine, programmés sur le téléphone. Aucun jeton de notification n'est créé. Les notifications et les widgets peuvent afficher vos chiffres sur l'écran verrouillé : vous pouvez retirer les chiffres des rappels dans Profil › Prométhée, et retirer les widgets.</li>
+</ul>
+
+<p>Ces autorisations sont facultatives. Seules les fonctions concernées sont indisponibles si vous les refusez.</p>
+
+<h2>Abonnement</h2>
+
+<p>L'abonnement est vendu <strong>par Apple</strong>, via les achats intégrés de l'App Store. L'éditeur ne voit jamais vos coordonnées bancaires. L'application demande seulement à l'App Store si un abonnement est actif et jusqu'à quand. Cette réponse reste sur l'appareil et n'est associée à aucun compte chez l'éditeur.</p>
+
+<h2>App Santé (HealthKit)</h2>
+
+<p>La connexion à l'app Santé est facultative et se révoque dans <strong>Réglages › Santé › Accès aux données</strong>.</p>
+
+<ul>
+<li><strong>En lecture</strong> : votre poids ; vos pas, votre énergie active et votre énergie au repos, pour situer votre dépense ; vos séances d'entraînement, si vous choisissez de les importer.</li>
+<li><strong>En écriture</strong> : les calories et macronutriments de vos journées enregistrées.</li>
+</ul>
+
+<p>Vos pas et vos énergies active et au repos restent sur le téléphone. En revanche, <strong>si vous avez accepté d'utiliser le conseiller</strong>, votre poids, votre poids visé et les calories de vos séances du jour font partie du résumé envoyé, y compris lorsqu'ils proviennent de l'app Santé. L'écran d'accord le précise avant le premier envoi.</p>
+
+<p>Les données issues de l'app Santé ne sont jamais utilisées à des fins publicitaires ou de marketing, ni vendues.</p>
+
+<h2>Vos droits (RGPD)</h2>
+
+<p>Vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation, d'opposition et de portabilité, ainsi que du droit de retirer votre consentement à tout moment. L'essentiel s'exerce directement dans <strong>Profil › Données &amp; Confidentialité</strong> :</p>
+
+<ul>
+<li><strong>Accès et portabilité</strong> : export CSV du journal et export JSON réimportable. La conversation et les photos de repas n'y figurent pas : elles restent consultables dans l'application.</li>
+<li><strong>Bilan PDF</strong> : un résumé des 30 derniers jours, que vous seul choisissez de transmettre.</li>
+<li><strong>Effacement</strong> : suppression en une action de toutes les données de l'application sur le téléphone, conversation et photos comprises. Seul l'état de votre abonnement est conservé, car il dépend de votre compte Apple. Désinstaller l'application supprime aussi ces données.</li>
+</ul>
+
+<p>L'éditeur ne conservant aucune copie et aucun identifiant, il ne peut pas retrouver ce qui a transité par le relais. Pour toute demande, écrivez à <a href="mailto:hugo.cotty1@gmail.com">hugo.cotty1@gmail.com</a>. Vous pouvez aussi saisir la CNIL (cnil.fr).</p>
+
+<h2>Durées de conservation</h2>
+
+<ul>
+<li><strong>Sur votre téléphone</strong> : jusqu'à ce que vous les effaciez ou désinstalliez l'application.</li>
+<li><strong>Sur le relais</strong> : ni message ni photo n'est écrit. Seuls des journaux d'erreur sans contenu peuvent exister.</li>
+<li><strong>Chez les prestataires</strong> : voir le tableau ci-dessus.</li>
+</ul>
+
+<h2>Sécurité</h2>
+
+<p>Les échanges passent par des connexions chiffrées (HTTPS). Les données locales sont dans le stockage privé de l'application : protégez votre téléphone par un code.</p>
+
+<h2>Âge minimum</h2>
+
+<p>Prométhée est réservé aux personnes de <strong>18 ans ou plus</strong>. Les conditions de l'API Gemini de Google interdisent son usage dans une application susceptible d'être utilisée par des mineurs.</p>
+
+<h2>Avertissement médical</h2>
+
+<p>Prométhée est un outil de suivi personnel à visée informative. Ses repères proviennent de sources publiques (ANSES, PNNS, règlement UE 1169/2011, OMS) et correspondent à des populations adultes générales. Ni ces repères ni les réponses du conseiller ne constituent un avis médical. Ils ne remplacent pas la consultation d'un professionnel de santé, en particulier en cas de grossesse, de pathologie, de traitement en cours ou de trouble du comportement alimentaire.</p>
+
+<h2>Modifications</h2>
+
+<p>Toute évolution de cette politique sera publiée à cette adresse, avec mise à jour de la date en tête de document.</p>
 
 </main>
 </body>
